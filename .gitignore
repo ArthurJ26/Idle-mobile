@@ -1,0 +1,20 @@
+# Build / Gradle
+*.iml
+.gradle/
+/build/
+/app/build/
+.kotlin/
+# IDE
+.idea/
+# Arquivos locais e segredos
+local.properties
+app/google-services.json
+*.jks
+*.keystore
+*.apk
+*.aab
+.env
+service-account*.json
+# SO
+.DS_Store
+Thumbs.db

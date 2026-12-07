@@ -1,0 +1,45 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- CAMPO DE BUSCA -->
+    <EditText
+        android:id="@+id/editBusca"
+        android:hint="Buscar jogos"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:textColor="#000"
+        android:textColorHint="#888"/>
+
+    <!-- BOTÃO BUSCAR -->
+    <Button
+        android:id="@+id/btnBuscar"
+        android:text="Buscar"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6200EE"
+        android:layout_below="@id/editBusca"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+
+    <!-- LISTA -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerJogos"
+        android:layout_below="@id/btnBuscar"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- LOADING -->
+    <ProgressBar
+        android:id="@+id/progressJogos"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textTitulo"
+        android:text="Amigos"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:padding="16dp"
+        android:textColor="#000000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Pedidos pendentes -->
+            <TextView
+                android:id="@+id/textPedidos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pedidos de amizade"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#E65100"
+                android:paddingBottom="6dp"
+                android:letterSpacing="0.05"
+                android:visibility="gone"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerPedidos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:visibility="gone"/>
+
+            <!-- Divisor (visível quando há pedidos) -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Lista de amigos -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Meus amigos"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#555555"
+                android:paddingBottom="6dp"
+                android:letterSpacing="0.05"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerAmigos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

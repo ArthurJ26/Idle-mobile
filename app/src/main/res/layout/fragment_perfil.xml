@@ -1,0 +1,28 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/editNome"
+        android:layout_width="395dp"
+        android:layout_height="61dp"
+        android:hint="Nome" />
+
+    <EditText
+        android:id="@+id/editBio"
+        android:layout_width="374dp"
+        android:layout_height="60dp"
+        android:layout_below="@id/editNome"
+        android:layout_marginTop="40dp"
+        android:hint="Bio" />
+
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editBio"
+        android:layout_marginTop="54dp"
+        android:text="Salvar" />
+
+</RelativeLayout>

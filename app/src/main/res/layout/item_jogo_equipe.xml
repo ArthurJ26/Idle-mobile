@@ -1,0 +1,23 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="115dp">
+
+    <ImageView
+        android:id="@+id/imageJogo"
+        android:layout_width="70dp"
+        android:layout_height="105dp"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:id="@+id/textNomeJogo"
+        android:layout_toEndOf="@id/imageJogo"
+        android:layout_marginStart="12dp"
+        android:layout_centerVertical="true"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

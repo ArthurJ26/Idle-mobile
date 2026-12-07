@@ -1,0 +1,27 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/imageJogo"
+        android:layout_width="80dp"
+        android:layout_height="120dp"/>
+
+    <TextView
+        android:id="@+id/textNomeJogo"
+        android:layout_toEndOf="@id/imageJogo"
+        android:layout_marginStart="8dp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/textAvaliacao"
+        android:layout_below="@id/textNomeJogo"
+        android:layout_toEndOf="@id/imageJogo"
+        android:layout_marginStart="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>

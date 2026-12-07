@@ -1,0 +1,11 @@
+# Copie para local.properties (não versionado) e preencha.
+sdk.dir=CAMINHO/DO/ANDROID/SDK
+# Credenciais da API IGDB (Twitch Developer Console)
+IGDB_CLIENT_ID=seu_client_id
+IGDB_CLIENT_SECRET=seu_client_secret
+# Steam Web API (https://steamcommunity.com/dev/apikey)
+STEAM_API_KEY=sua_chave
+# NewsAPI (https://newsapi.org)
+NEWS_API_KEY=sua_chave
+# ExchangeRate-API (https://www.exchangerate-api.com)
+EXCHANGE_RATE_API_KEY=sua_chave

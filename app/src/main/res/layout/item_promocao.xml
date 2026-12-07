@@ -1,0 +1,95 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:layout_marginHorizontal="10dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <!-- IMAGEM -->
+        <ImageView
+            android:id="@+id/imageJogo"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop" />
+
+        <!-- TÍTULO -->
+        <TextView
+            android:id="@+id/textTitulo"
+            android:layout_below="@id/imageJogo"
+            android:layout_marginTop="8dp"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- PREÇO ANTIGO -->
+        <TextView
+            android:id="@+id/textPrecoAntigo"
+            android:layout_below="@id/textTitulo"
+            android:layout_marginTop="4dp"
+            android:textColor="#888"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- PREÇO ATUAL -->
+        <TextView
+            android:id="@+id/textPreco"
+            android:layout_toEndOf="@id/textPrecoAntigo"
+            android:layout_alignBaseline="@id/textPrecoAntigo"
+            android:layout_marginStart="10dp"
+            android:textColor="#00C853"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- DESCONTO (DESTACADO) -->
+        <TextView
+            android:id="@+id/textDesconto"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/textTitulo"
+            android:background="#FF5252"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:padding="4dp"
+            android:textSize="12sp"
+            android:text="-70%"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- LOJA -->
+        <TextView
+            android:id="@+id/textLoja"
+            android:layout_below="@id/textPrecoAntigo"
+            android:layout_marginTop="4dp"
+            android:textColor="#2962FF"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- BOTÃO -->
+        <Button
+            android:id="@+id/btnOutrasOfertas"
+            android:layout_below="@id/textLoja"
+            android:layout_marginTop="6dp"
+            android:text="Ver outras ofertas"
+            android:textSize="12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textTitulo"
+        android:text="Mensagens"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:padding="16dp"
+        android:textColor="#000000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="80dp">
+
+            <!-- ─── Amigos ───────────────────────── -->
+            <TextView
+                android:id="@+id/labelAmigos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="AMIGOS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#888888"
+                android:paddingStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp"
+                android:letterSpacing="0.1"
+                android:visibility="gone"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerChatsAmigos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:visibility="gone"/>
+
+            <!-- ─── Grupos ───────────────────────── -->
+            <TextView
+                android:id="@+id/labelGrupos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GRUPOS"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#888888"
+                android:paddingStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp"
+                android:letterSpacing="0.1"
+                android:visibility="gone"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerChatsGrupos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:visibility="gone"/>
+
+            <!-- ─── Times ────────────────────────── -->
+            <TextView
+                android:id="@+id/labelTimes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TIMES"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#6200EE"
+                android:paddingStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingBottom="4dp"
+                android:letterSpacing="0.1"
+                android:visibility="gone"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerChatsTimes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabNovaConversa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:src="@android:drawable/ic_input_add"
+        android:contentDescription="Nova conversa"/>
+
+</LinearLayout>

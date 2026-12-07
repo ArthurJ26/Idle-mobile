@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Avatar -->
+            <ImageView
+                android:id="@+id/imagePerfil"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center_horizontal"
+                android:src="@android:drawable/sym_def_app_icon"
+                android:scaleType="centerCrop"/>
+
+            <!-- Nome -->
+            <TextView
+                android:id="@+id/textNome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000"/>
+
+            <!-- Bio -->
+            <TextView
+                android:id="@+id/textBio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:textSize="15sp"
+                android:textColor="#666666"/>
+
+            <!-- Botão adicionar amigo -->
+            <Button
+                android:id="@+id/btnAdicionarAmigo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Adicionar amigo"/>
+
+            <!-- ─── Seção Avaliações ──────────────────── -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Últimas avaliações"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:paddingBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerAvaliacoes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+
+            <!-- ─── Seção Steam ───────────────────────── -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingBottom="10dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Steam"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"/>
+            </LinearLayout>
+
+            <!-- Mensagem quando sem Steam vinculada -->
+            <TextView
+                android:id="@+id/textSteamVazio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Este jogador ainda não está vinculado à Steam."
+                android:textSize="14sp"
+                android:textColor="#888888"
+                android:gravity="center"
+                android:paddingVertical="16dp"
+                android:visibility="gone"/>
+
+            <!-- Jogos mais jogados -->
+            <TextView
+                android:id="@+id/labelJogosSteam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎮  Jogos mais jogados"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#555555"
+                android:paddingBottom="6dp"
+                android:visibility="gone"/>
+
+            <HorizontalScrollView
+                android:id="@+id/layoutJogosSteam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:id="@+id/layoutJogosInner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingBottom="8dp"/>
+
+            </HorizontalScrollView>
+
+            <!-- Últimas conquistas -->
+            <TextView
+                android:id="@+id/labelConquistas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏆  Últimas conquistas"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#555555"
+                android:paddingTop="14dp"
+                android:paddingBottom="6dp"
+                android:visibility="gone"/>
+
+            <LinearLayout
+                android:id="@+id/layoutConquistas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,65 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/editNomeEquipe"
+            android:layout_width="386dp"
+            android:layout_height="111dp"
+            android:hint="Nome da equipe" />
+
+        <EditText
+            android:id="@+id/editBuscarJogo"
+            android:layout_width="383dp"
+            android:layout_height="96dp"
+            android:layout_below="@id/editNomeEquipe"
+            android:layout_marginTop="10dp"
+            android:hint="Buscar jogo" />
+
+        <Button
+            android:id="@+id/btnBuscarJogo"
+            android:text="Buscar jogo"
+            android:layout_below="@id/editBuscarJogo"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerJogosEquipe"
+            android:layout_width="371dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/btnBuscarJogo"
+            android:layout_marginTop="10dp" />
+
+        <Spinner
+            android:id="@+id/spinnerModo"
+            android:layout_width="381dp"
+            android:layout_height="60dp"
+            android:layout_below="@id/recyclerJogosEquipe"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/editQuantidade"
+            android:layout_width="380dp"
+            android:layout_height="67dp"
+            android:layout_below="@id/spinnerModo"
+            android:layout_marginTop="-4dp"
+            android:hint="Quantidade de jogadores"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnCriarEquipe"
+            android:text="Criar equipe"
+            android:layout_below="@id/editQuantidade"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>
+
+</ScrollView>
